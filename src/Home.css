@@ -1,0 +1,96 @@
+
+
+.train-food{
+  
+
+  height:300px;
+  width: 900px;
+  background-color: rgb(246, 222, 177);
+  border:3px solid black;
+  
+  padding-top: 10px ;
+  margin-top: 10px;
+  border-radius: 70px;
+  margin-bottom: 40px;
+  
+  
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+.number{
+  color:blue;
+  border: solid pink;
+  border-radius: 5px;
+
+}
+.span{
+  font-weight: 700px;
+  
+}
+.lable{
+  padding: 10px 10x 10px 10px;
+  margin-top: 50px;
+  color: blue;
+}
+.ul{
+  color: blue;
+  margin-left: 20px;
+  margin-top :30px;
+}
+.li{
+  margin-bottom: 30px;
+}
+.train-food:hover{
+  box-shadow: 8px 8px 8px rgb(85, 85, 81);
+  
+  left:700px;
+  top: 150px;
+
+}
+.h1{
+  margin-left:20px; 
+  padding: 20px 20px 20px 20px;
+}
+.busstand{
+  height:300px;
+  width: 900px;
+  background-color:rgb(241, 211, 154);
+  padding-top: 10px ;
+  margin-top: 10px;
+  border-radius: 70px;
+  
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-bottom:10px ;
+}
+.busstand:hover{
+  box-shadow: 8px 8px 8px rgb(85, 85, 81);
+  
+
+}
+.body{
+  
+  background-color: rgb(235, 181, 190);
+  margin-left: 50px;
+  margin-right: 50px;
+}
+.h2{
+  margin: 20px 20px 20px 20px;
+}
+.input1{
+  border-radius: 50px;
+  border-color: black;
+}
+.hotel{
+  width: 1200px;
+  height: 500px;
+  border: 3px solid black;
+  border-radius: 50px;
+  align-items: center;
+  margin-top: 50px;
+  
+}
+
+
+

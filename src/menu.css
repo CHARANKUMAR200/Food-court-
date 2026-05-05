@@ -1,0 +1,42 @@
+.menu-card{
+    padding-top: 10px;
+    
+    display:flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap:100px;
+    margin-top: 60px;
+    margin-left: 50px;
+    margin-top: 20px;
+   
+}
+.nonveg-con{
+    background-color: rgb(192, 222, 146);
+    height: 500px;
+    border-radius: 50px;
+   
+}
+.non-veg{
+   
+    
+    display:flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap:100px;
+    margin-top: 60px;
+    margin-left: 50px;
+    margin-top: 20px;
+
+}
+.non-con{
+    margin-top: 50px;
+    margin-bottom:50px ;
+    
+    height: 500px;
+    border-radius: 50px;
+     background-color: palevioletred;
+
+}
+.foodcard{
+    border-color: solid black;
+}
